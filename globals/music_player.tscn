@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ccp57mfcfkndb"]
+
+[ext_resource type="AudioStream" uid="uid://bu217bjlnf0ko" path="res://assets/sounds/Spring-Flowers(chosic.com).mp3" id="1_3le6b"]
+
+[node name="MusicPlayer" type="Node" unique_id=1907701335]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1608152171]
+stream = ExtResource("1_3le6b")
+volume_db = -2.737
+autoplay = true

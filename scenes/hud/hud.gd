@@ -19,8 +19,8 @@ func _enter_tree() -> void:
 func _ready() -> void:
 	game_over.hide()
 
-	score_label.text = str(GameState.score).pad_zeros(3)
-	level_label.text = "L: 1"
+	score_label.text = "000 (Best: %d)" % GameState.high_score
+	level_label.text = "L: 01"
 	spawn_time_label.text = "7.2s"
 
 
@@ -37,7 +37,7 @@ func _on_quit_button_pressed() -> void:
 
 
 func _on_brick_landed(_y: float) -> void:
-	score_label.text = str(GameState.score).pad_zeros(3)
+	score_label.text = "%03d (Best: %d)" % [GameState.score, GameState.high_score]
 
 	spawn_remaining_time = spawn_time
 	spawn_time_label.text = "%.1fs" % spawn_time
@@ -47,7 +47,7 @@ func _on_level_up(level: int, spawn_delay: float) -> void:
 	spawn_time = spawn_delay
 	spawn_remaining_time = spawn_delay
 
-	level_label.text = "L: " + str(level)
+	level_label.text = "L: %02d" % level
 	spawn_time_label.text = "%.1fs" % spawn_delay
 
 

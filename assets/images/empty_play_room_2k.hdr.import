@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://jdmkhao0otkw"
 path.bptc="res://.godot/imported/empty_play_room_2k.hdr-89266d4190283ef8f0a940e70e5335b0.bptc.ctex"
+path.astc="res://.godot/imported/empty_play_room_2k.hdr-89266d4190283ef8f0a940e70e5335b0.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/images/empty_play_room_2k.hdr"
-dest_files=["res://.godot/imported/empty_play_room_2k.hdr-89266d4190283ef8f0a940e70e5335b0.bptc.ctex"]
+dest_files=["res://.godot/imported/empty_play_room_2k.hdr-89266d4190283ef8f0a940e70e5335b0.bptc.ctex", "res://.godot/imported/empty_play_room_2k.hdr-89266d4190283ef8f0a940e70e5335b0.astc.ctex"]
 
 [params]
 

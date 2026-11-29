@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cage1p4sal3b1"
 path.s3tc="res://.godot/imported/rubber_tiles_diff_1k.jpg-e11498d51c1e395e7b77931b90c90adb.s3tc.ctex"
+path.etc2="res://.godot/imported/rubber_tiles_diff_1k.jpg-e11498d51c1e395e7b77931b90c90adb.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/textures/rubber_tiles_diff_1k.jpg"
-dest_files=["res://.godot/imported/rubber_tiles_diff_1k.jpg-e11498d51c1e395e7b77931b90c90adb.s3tc.ctex"]
+dest_files=["res://.godot/imported/rubber_tiles_diff_1k.jpg-e11498d51c1e395e7b77931b90c90adb.s3tc.ctex", "res://.godot/imported/rubber_tiles_diff_1k.jpg-e11498d51c1e395e7b77931b90c90adb.etc2.ctex"]
 
 [params]
 

@@ -4,6 +4,7 @@ extends Node3D
 @onready var pivot: Node3D = $Pivot
 @onready var brick_mesh: MeshInstance3D = $Pivot/BrickMesh
 @onready var timer: Timer = $Timer
+@onready var audio_stream_player_3d: AudioStreamPlayer3D = $AudioStreamPlayer3D
 
 const ROTATION_SPEED: float = 2.0
 const MOVEMENT_SPEED: float = 2.0
@@ -91,6 +92,7 @@ func raise_spawner(y_position: float) -> void:
 
 func drop_brick() -> void:
 	SignalHub.emit_brick_dropped(brick_mesh.global_transform)
+	audio_stream_player_3d.play()
 	brick_mesh.hide()
 
 
@@ -112,7 +114,7 @@ func _on_brick_landed(y_position: float) -> void:
 
 
 func _on_game_over() -> void:
-	print("spawner: game over")
+	pass
 
 
 func _on_timer_timeout() -> void:

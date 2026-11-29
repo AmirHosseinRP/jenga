@@ -19,13 +19,13 @@ config/icon="res://icon.svg"
 
 SignalHub="*uid://dhhhdxkxegjpt"
 GameState="*uid://deqwbknywvs63"
+MusicPlayer="*uid://ccp57mfcfkndb"
 
 [display]
 
 window/size/viewport_width=648
 window/size/viewport_height=1152
-window/size/window_width_override=486
-window/size/window_height_override=864
+window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep_width"
 
@@ -82,3 +82,4 @@ drop={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+textures/vram_compression/import_etc2_astc=true

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c812nkqffm7e0"
 path.s3tc="res://.godot/imported/plywood_nor_gl_1k.jpg-05da4445ca0e8fe0847973ff7038044a.s3tc.ctex"
+path.etc2="res://.godot/imported/plywood_nor_gl_1k.jpg-05da4445ca0e8fe0847973ff7038044a.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/textures/plywood_nor_gl_1k.jpg"
-dest_files=["res://.godot/imported/plywood_nor_gl_1k.jpg-05da4445ca0e8fe0847973ff7038044a.s3tc.ctex"]
+dest_files=["res://.godot/imported/plywood_nor_gl_1k.jpg-05da4445ca0e8fe0847973ff7038044a.s3tc.ctex", "res://.godot/imported/plywood_nor_gl_1k.jpg-05da4445ca0e8fe0847973ff7038044a.etc2.ctex"]
 
 [params]
 
